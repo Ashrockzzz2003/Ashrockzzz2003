@@ -8,7 +8,7 @@
 - 😌 Curious!
 - 👀 Into Competetive Programming [[CodeChef](https://www.codechef.com/users/ashrock_m13), [CodeForces](https://codeforces.com/profile/ashrock_m13), [LeetCode](https://leetcode.com/ashrockzzz2003/)].
 - 🎼 Musician | 3D Graphic Designer | Programmer | Artist | Software Designer, Developer...
-- 🧠 Exploring AI Search Methods, Distributed Computing, Infrastructure as code!
+- 🧠 Exploring the foundational math behind AI.
 - 🍎 `MacOS` fanboy!
 - `Google's Material 3 UI` fanboy!
 
